@@ -1,0 +1,8 @@
+# Build directory
+build/
+
+# Visual Studio temporary files
+.vs/
+
+# Compiled executables
+*.exe
